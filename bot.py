@@ -1,9 +1,3 @@
-"""
-Shopify Hunter Bot — Telegram Bot
-Two modules: /findstores (dork search) + /fetchstores (product checker)
-Plus /proxy (scrape & validate proxies)
-"""
-
 import os
 import re
 import time
@@ -29,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 # ─── CONFIG ──────────────────────────────────────────────────────────────────
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8200123737:AAEq3e-4FLanZ4NRZjjzNg6UCIkitXvH9Jk")
 
 SHOPIFY_DORKS = [
     "inurl:myshopify.com",
