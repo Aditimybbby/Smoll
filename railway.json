@@ -7,8 +7,3 @@
     "restartPolicyMaxRetries": 10
   }
 }
-```
-
-Create `Procfile` (backup, optional but safe):
-```
-worker: python bot.py
